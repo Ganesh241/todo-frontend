@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Todo Application</h1>
+
+<!-- LANDING PAGE -->
+<div id="authPage" class="page">
+
+    <div class="card">
+        <h2>Welcome</h2>
+
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+        <button class="secondary" onclick="signup()">Signup</button>
+    </div>
+
+</div>
+
+<!-- DASHBOARD PAGE -->
+<div id="dashboardPage" class="page hidden">
+
+    <div class="card">
+        <h2>Create Task</h2>
+        <input type="text" id="title" placeholder="Title">
+        <input type="text" id="description" placeholder="Description">
+
+        <select id="priority">
+            <option value="">Select Priority</option>
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+        </select>
+
+        <button onclick="createTask()">Add Task</button>
+    </div>
+
+    <div class="card">
+        <h2>My Tasks</h2>
+        <ul id="taskList"></ul>
+        <button class="logout" onclick="logout()">Logout</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
